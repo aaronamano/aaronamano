@@ -1,18 +1,16 @@
-```json
-{
-  "profile": {
-    "greeting": "Hey, I'm Aaron 👋",
-    "ethnicity": "Filipino 🇵🇭",
-    "type": "ambivert"
+```javascript
+const profile = {
+  greeting: "Hey, I'm Aaron 👋",
+  ethnicity: "Filipino 🇵🇭",
+  type: "ambivert",
+  contacts: {
+    email: "amanoac (at) umich (dot) edu",
+    portfolio: "aaronamano.vercel.app",
+    github: "github.com/aaronamano",
+    linkedin: "linkedin.com/in/aaronamano"
   },
-  "contacts": {
-    "email": "amanoac (at) umich (dot) edu",
-    "portfolio": "aaronamano.vercel.app",
-    "github": "github.com/aaronamano",
-    "linkedin": "linkedin.com/in/aaronamano"
-  },
-  "hobbies": ["building", "traveling", "piano", "Detroit Pistons", "FIFA", "F1 racing", "anime", "manga", "raves"],
-  "interests": ["RAG", "LLMs", "Inference", "HPC", "Systems Programming", "AI Agents", "PyTorch", "Google Cloud"]
+  hobbies: "whatever sidequests come to mind",
+  interests: ["RAG", "LLMs", "Inference", "HPC", "Systems Programming", "AI Agents", "PyTorch", "Google Cloud"]
 }
 ```
 
