@@ -9,8 +9,8 @@ const profile = {
     github: "github.com/aaronamano",
     linkedin: "linkedin.com/in/aaronamano"
   },
-  hobbies: "whatever sidequests come to mind",
-  interests: ["RAG", "LLMs", "Inference", "HPC", "Systems Programming", "AI Agents", "PyTorch", "Google Cloud"]
+  hobbies: ["piano", "coding", "NBA", "FC", "Netflix", "anime/manga"],
+  interests: ["LLMs", "Inference", "Compute", "AI Agents", "Deep Learning", "PyTorch", "Google Cloud"]
 }
 ```
 
