@@ -3,14 +3,10 @@ const profile = {
   greeting: "Hey, I'm Aaron 👋",
   ethnicity: "Filipino 🇵🇭",
   type: "ambivert",
-  contacts: {
-    email: "amanoac (at) umich (dot) edu",
-    portfolio: "aaronamano.vercel.app",
-    github: "github.com/aaronamano",
-    linkedin: "linkedin.com/in/aaronamano"
-  },
-  hobbies: ["piano", "building", "anime/manga", "F1", "NBA"],
-  interests: ["LLMs", "Inference", "Computing", "AI Agents", "Deep Learning"]
+  email: "amanoac (at) umich (dot) edu",
+  portfolio: "aaronamano.vercel.app",
+  hobbies: ["piano", "building", "anime/manga", "F1", "NBA", "classical music"],
+  interests: ["LLMs", "Inference", "Computing", "AI Agents", "Deep Learning", "Performance"]
 }
 ```
 
